@@ -1,0 +1,10 @@
+.heading
+{
+    color: orange;
+    background-color: darkblue;
+    text-align: center;
+}
+.container
+{
+    border: 2px solid black;
+}
